@@ -52,20 +52,30 @@ I move between software and hardware: programming, computer vision, developer to
 <div align="center">
 
 ### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,cpp,dart,html,css,js&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,html,css,js&theme=dark" alt="C, C++, Java, Python, Dart, HTML, CSS and JavaScript"/>
 
 ### 🧰 Frameworks and tools
 <img src="https://skillicons.dev/icons?i=flutter,opencv,git,github,vscode,blender,linux&theme=dark" alt="Frameworks and tools"/>
+
+### 🛡️ Cybersecurity tools
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Nmap-2E6E9E?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo= burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit"/>
+</p>
 
 </div>
 
 | Area | Technologies and interests |
 |---|---|
-| 🧑‍💻 Programming | Python, C++, Dart, JavaScript |
+| 🧑‍💻 Programming | C, C++, Java, Python, Dart, JavaScript |
 | 📱 App development | Flutter |
 | 👁️ Computer vision | OpenCV, MediaPipe, motion capture |
 | 🤖 Engineering | Robotics, embedded systems, device communication |
-| 🛠️ Development | Git, GitHub, VS Code, Linux |
+| 🛠️ Development | Git, GitHub, VS Code, Linux |\n| 🛡️ Cybersecurity learning | Kali Linux, Wireshark, Nmap, Burp Suite, OWASP ZAP, Metasploit |
 | 🌌 Science | Physics, aerospace, space science, scientific computing |
 
 ---
