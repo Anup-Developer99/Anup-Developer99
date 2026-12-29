@@ -1,39 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220" role="img" aria-labelledby="title desc">
-  <title id="title">Animated hacker profile avatar</title>
-  <desc id="desc">A stylized hooded developer face with softly pulsing circuit details and scanning lines.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+  <title id="title">Animated dotted cyber face</title>
+  <desc id="desc">An original abstract face built from a field of warm orange dots, with a subtle animated shimmer and scanning pulse.</desc>
   <defs>
-    <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#07111f"/>
+    <radialGradient id="bg"><stop offset="0" stop-color="#21170f"/><stop offset="1" stop-color="#0d0c0b"/></radialGradient>
+    <radialGradient id="dots" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#ffd39a"/><stop offset=".55" stop-color="#f59e0b"/><stop offset="1" stop-color="#b45309"/>
+    </radialGradient>
+    <pattern id="dotfield" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="4.5" cy="4.5" r="2.25" fill="url(#dots)">
+        <animate attributeName="opacity" values=".68;1;.68" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+    </pattern>
+    <clipPath id="silhouette">
+      <path d="M210 26 C130 26 83 83 86 157 C89 220 130 257 210 270 C290 257 331 220 334 157 C337 83 290 26 210 26Z"/>
+    </clipPath>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffe0b2" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-    <clipPath id="face"><path d="M112 92 Q180 48 248 92 L238 164 Q180 205 122 164Z"/></clipPath>
-    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
-  <rect width="360" height="220" rx="18" fill="#080f1d"/>
-  <path d="M54 220 Q57 112 112 61 Q180 8 248 61 Q303 112 306 220Z" fill="url(#hood)" stroke="#1e3a5f" stroke-width="3"/>
-  <path d="M112 92 Q180 48 248 92 L238 164 Q180 205 122 164Z" fill="#111c2d" stroke="#334155" stroke-width="2"/>
-  <g clip-path="url(#face)">
-    <path d="M130 126 Q151 108 171 126" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
-    <path d="M189 126 Q209 108 230 126" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
-    <path d="M180 132 L172 155 L188 155" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
-    <path d="M151 171 Q180 183 209 171" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
-    <rect x="100" y="0" width="160" height="4" fill="#67e8f9" opacity=".8">
-      <animate attributeName="y" values="75;185;75" dur="3.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".05;.9;.05" dur="3.2s" repeatCount="indefinite"/>
+  <rect width="420" height="300" rx="22" fill="url(#bg)"/>
+  <circle cx="210" cy="145" r="128" fill="none" stroke="#9a5b21" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="210" cy="145" r="116" fill="none" stroke="#f59e0b" stroke-opacity=".16" stroke-dasharray="2 8"/>
+  <g clip-path="url(#silhouette)">
+    <rect x="65" y="15" width="290" height="265" fill="url(#dotfield)"/>
+    <!-- Eye shadows create a calm, abstract face without a literal mask. -->
+    <path d="M116 133 Q151 105 183 132 Q153 150 116 133Z" fill="#17100b"/>
+    <path d="M237 132 Q269 105 304 133 Q267 150 237 132Z" fill="#17100b"/>
+    <path d="M205 137 L190 188 Q210 198 230 188Z" fill="#17100b" opacity=".9"/>
+    <path d="M164 220 Q210 238 256 220" fill="none" stroke="#17100b" stroke-width="9" stroke-linecap="round"/>
+    <!-- Fine dotted highlights restore the particle-built surface across facial features. -->
+    <path d="M123 132 Q151 116 176 133 M244 133 Q270 116 296 132 M176 218 Q210 230 244 218" fill="none" stroke="#fbbf72" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round" opacity=".8"/>
+    <rect x="75" y="0" width="270" height="5" fill="url(#scan)">
+      <animate attributeName="y" values="38;270;38" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".08;.85;.08" dur="5s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <path d="M85 78 L104 64 M275 78 L256 64 M72 148 L101 148 M288 148 L259 148" stroke="url(#glow)" stroke-width="2" stroke-linecap="round" opacity=".8"/>
-  <circle cx="180" cy="110" r="92" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".35">
-    <animate attributeName="r" values="88;98;88" dur="3s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".15;.55;.15" dur="3s" repeatCount="indefinite"/>
-  </circle>
-  <g fill="#67e8f9">
-    <circle cx="70" cy="48" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" repeatCount="indefinite"/></circle>
-    <circle cx="291" cy="43" r="2"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
-    <circle cx="54" cy="178" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="310" cy="175" r="2"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <path d="M75 94 L92 94 L102 82 M345 94 L328 94 L318 82 M75 205 L92 205 L102 217 M345 205 L328 205 L318 217" fill="none" stroke="#d97706" stroke-width="1.5" opacity=".6"/>
+  <g fill="#fbbf72">
+    <circle cx="72" cy="56" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="348" cy="55" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="245" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="245" r="2"><animate attributeName="opacity" values="1;.2;1" dur="1.7s" repeatCount="indefinite"/></circle>
   </g>
-  <text x="180" y="211" text-anchor="middle" fill="#a5f3fc" font-family="monospace" font-size="9" letter-spacing="3">SYSTEM ONLINE</text>
+  <text x="210" y="291" text-anchor="middle" fill="#d6a36b" font-family="monospace" font-size="9" letter-spacing="3">ANUP // DIGITAL MIND</text>
 </svg>
