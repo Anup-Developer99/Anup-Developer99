@@ -10,31 +10,15 @@
 
 <br/>
 
-<table>
-<tr>
-<td bgcolor="#F72585" align="center">
-<table>
-<tr>
-<td bgcolor="#7209B7" align="center">
-<table>
-<tr>
-<td bgcolor="#3A0CA3" align="center">
-<table>
-<tr>
-<td bgcolor="#4CC9F0" align="center">
-<img src="https://cyberbiotics.pages.dev/assets/anup-portrait.webp" width="190" alt="Portrait"/>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+<a href="https://cyberbiotics.pages.dev/">
+  <img src="https://images.weserv.nl/?url=cyberbiotics.pages.dev%2Fassets%2Fanup-portrait.webp&w=190&h=190&fit=cover&mask=circle&border=7%2C4CC9F0" width="204" alt="Anup's circular profile portrait with a cyan border"/>
+</a>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Anup-Developer99/Anup-Developer99/main/assets/hacker-face.svg" width="280" alt="Animated hacker face illustration"/>
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2100&pause=500&color=4CC9F0&center=true&vCenter=true&width=760&lines=Student+%7C+Developer+%7C+Scientific+Explorer;Building+software+and+exploring+hardware;AI+%2F+Computer+Vision+%2F+Robotics;Physics+%2F+Space+%2F+Scientific+Computing;Learn.+Experiment.+Build.+Refine." alt="Animated introduction"/>
 
